@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<university>
+    <student>
+        <idNumber>2024-0997</idNumber>
+        <lastname>Sumalinab</lastname>
+        <firstname>Kenth</firstname>
+        <middlename>Bagay</middlename>
+        <course>BSIT</course>
+        <Subjects>
+            <subject>
+                <subjectTitle>Integrative Programming 1</subjectTitle>
+                <time>8:00 AM - 9:30 AM</time>
+                <day>Tuesday</day>
+                <room>TBA</room>
+                <numericGrade>85</numericGrade>
+            </subject>
+            <subject>
+                <subjectTitle>Networking 1</subjectTitle>
+                <time>10:00 AM - 11:30 AM</time>
+                <day>Tuesday</day>
+                <room>Room 102</room>
+                <numericGrade>88</numericGrade>
+            </subject>
+            <subject>
+                <subjectTitle>Information Management</subjectTitle>
+                <time>1:00 PM - 2:30 PM</time>
+                <day>Wednesday</day>
+                <room>Room 103</room>
+                <numericGrade>90</numericGrade>
+            </subject>
+            <subject>
+                <subjectTitle>Information Assurance 1</subjectTitle>
+                <time>3:00 PM - 4:30 PM</time>
+                <day>Thursday</day>
+                <room>Room 104</room>
+                <numericGrade>92</numericGrade>
+            </subject>
+        </Subjects>
+    </student>
+</university>
